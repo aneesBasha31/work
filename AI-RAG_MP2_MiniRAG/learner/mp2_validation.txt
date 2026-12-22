@@ -1,0 +1,43 @@
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 2/5
+      Latency: 3255.32ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 4/6
+      Latency: 3537.08ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ TOPIC1
+      Q: What was the name of Mr Jabez Wilson's assistant?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 0/1
+      Latency: 2325.0ms
+
+  ✓ TOPIC2
+      Q: Who is Helen Stoner engaged to, and how long before her visit to Baker Street was she moved into her late sister's bedroom?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 0/3
+      Latency: 2495.71ms
+
+  ✓ TOPIC3
+      Q: How is Mrs Oakshott related to the thief who stole the Blue Carbuncle, and through what exact chain of buyers did the goose containing the gem travel from her to Mr Henry Baker?
+      Cited: 03_blue_carbuncle.txt
+      Expected: 03_blue_carbuncle.txt
+      Facts matched: 0/3
+      Latency: 3773.86ms
+
+  Source-match: 3/3
